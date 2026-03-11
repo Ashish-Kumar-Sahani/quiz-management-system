@@ -1,0 +1,89 @@
+body,html{
+         margin: 10px auto;
+         display:flex;
+         flex-direction: column;
+         justify-content: center;
+         margin-bottom: 10px;
+        }
+        h1{
+        justify-content: center;
+        display: flex;
+        color: rgb(49, 130, 236);
+        font-weight: 1200;
+        font-size: 50px;
+        font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        }
+        h3{
+          color: #4a4a4a;
+          font-weight: 500;
+          letter-spacing: 0.3px;
+        }
+        .container{
+         width:740px;
+        justify-content: center;
+        align-items: center;
+        display: flex;
+        flex-direction: column;
+        border-radius: 18px;
+       box-shadow: 0 0 10px rgb(210, 207, 207);
+        height: 100%;
+    }
+    form{
+        position: relative;
+    }
+     form input, select{
+    width: 250px;
+    height: 40px;
+    border-radius: 4px;
+    border: none;
+    box-shadow: 0 0 2px black;
+    outline: none;
+   display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  }
+  input::placeholder{
+    color: rgb(68, 68, 194);
+    padding-left: 10px;
+    font-size: 16px;
+  }
+  input:hover, select:hover {
+    border-color: #007BFF; 
+    background-color: #fff;  
+  }
+  input:focus, select:focus {
+    border-color: #007BFF; 
+    box-shadow: 0 0 5px rgba(0,123,255,0.5); 
+  } 
+  button{
+    margin: 20px auto;
+    width: 120px;
+    height: 43px;
+    border-radius: 6px;
+    border: none;
+    box-shadow: 0 0 1px black;
+    color:#ffffff;
+    background-color: #0d47a1;
+  }
+  button:hover{
+    color:#ffffff ;
+    background-color:#1565c0;
+    opacity: 0.7;
+  }
+  button:active{
+    color: #ffffff;
+    background-color:#002171;
+  }
+  a{
+    text-decoration: none;
+  }
+  img{
+    display: flex;
+    flex: row;
+    width: 30px;
+    height: 30px;
+    position: absolute;
+    margin-top:-39px;
+    margin-left:210px;
+  }
+  

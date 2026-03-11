@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart Quiz Dashboard</title>
+ <link rel="stylesheet" href="../css/home_Quiz.css">
+  <!-- <link rel="stylesheet" href="./css/home_Quiz.css" /> -->
+</head>
+
+<body>
+  <div class="dashboard">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="profile">
+        <img src="../html/UserDefault.png"  alt="Profile" class="profile-pic" />
+         <h2 id="headerFullName">Full Name</h2>
+      </div>
+
+      <nav class="menu">
+        <a href="#home" class="active">🏠 Home</a>
+        <a href="#quiz">🧠 Take a Quiz</a>
+        <a href="View_Result.html" onclick="openResultPage()">📊 View Results</a>
+        <a href="#leaderboard" >🏆 Leaderboard</a>
+      </nav>
+
+      <footer class="sidebar-footer">
+        <p>© 2026 Smart Quiz</p>
+      </footer>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <header class="header">
+        <h1>Welcome to Smart Quiz</h1>
+      <!-- 🔹 Header Right Section -->
+<div class="header-actions">
+  <button class="notif">🔔</button>
+
+  <!-- ⚙️ Settings Icon -->
+  <button class="settings" id="settingsIcon">⚙️</button>
+
+  <!-- 👤 Profile Dropdown -->
+  <div id="profileMenu" class="profile-menu hidden">
+  <img src="../html/UserDefault.png" alt="Profile" class="profile-pic">
+  
+  <h3 id="fullName">Full Name</h3>
+  <p id="userEmail">user@email.com</p>
+
+  <button id="updateProfileBtn">Update Profile</button>
+  <button id="logoutBtn">Logout</button>
+</div>
+</div>
+
+      </header>
+
+      <section class="about" id="home">
+        <h2>About the Quiz</h2>
+        <p>
+          This is your personalized quiz dashboard. You can take quizzes, view results,
+          and track your performance over time.
+        </p>
+      </section>
+
+      <section class="quiz-section" id="quiz">
+        <h2>Available Quizzes</h2>
+        <div class="quiz-cards">
+
+          <!-- HTML Quiz -->
+          <div class="quiz-card">
+            <h3>HTML Quiz</h3>
+            <p>Test your knowledge of web structure and tags.</p>
+            <a href="/Html_Quiz.html?id=1">
+              <button id="html">Start Quiz</button>
+            </a>
+          </div>
+
+          <!-- C++ Quiz -->
+          <div class="quiz-card">
+            <h3>C++ Quiz</h3>
+            <p>Challenge yourself with OOP and syntax questions.</p>
+            <a href="/Cpp_Quiz.html?id=2">
+              <button id="Cpp">Start Quiz</button>
+            </a>
+          </div>
+
+          <!-- DSA Quiz -->
+          <div class="quiz-card">
+            <h3>DSA Quiz</h3>
+            <p>Learn about data structures and algorithms.</p>
+            <button disabled>Coming Soon</button>
+          </div>
+
+          <!-- OOPs Quiz -->
+          <div class="quiz-card">
+            <h3>OOPs Quiz</h3>
+            <p>Master the concepts of inheritance and polymorphism.</p>
+            <button disabled>Coming Soon</button>
+          </div>
+
+        </div>
+      </section>
+
+      <section class="leaderboard" id="leaderboard">
+        <h2>Top Performers</h2>
+        <ul id="leaderboardList">
+          <!-- <li>1️⃣ Rohan Kumar — 98%</li>
+          <li>2️⃣ Neha Sharma — 94%</li>
+          <li>3️⃣ Ashish Sahani — 92%</li> -->
+        </ul>
+      </section>
+
+      <footer class="footer">
+        <p>Developed by <strong>Ashish Sahani</strong></p>
+        <p>
+          Contact 📧
+          <a href="mailto:Ak6940390@gmail.com">Ak6940390@gmail.com</a>
+        </p>
+      </footer>
+    </main>
+  </div>
+  <script src="/js/home_Quiz.js" ></script>
+</body>
+</html>

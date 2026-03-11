@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login Smart Quiz Website</title>
+ <link rel="stylesheet" href="../css/Login_Page.css" />
+</head>
+<body>
+  <h1>Smart Quiz</h1>
+  <div class="container">
+    <h3>Login</h3>
+    <form id="loginForm">
+      <p>Email / Username</p>
+      <input type="text" id="username" placeholder="Enter your Email/Username" required />
+
+      <p>Password</p>
+      <div style="display:flex;align-items:center;">
+        <input type="password" id="Password" placeholder="Enter your Password" required />
+        <span id="toggleIcon">
+          <a href="#" title="Show/Hide Password">
+            <img src="../html/hide.png" alt="Show/Hide Password Icon" />
+          </a>
+        </span>
+      </div>
+
+      <button type="submit" class="Login">Login</button>
+    </form>
+
+    <p>
+      <a href="#">Forgot Password</a> |
+      <a href="../html/Registration_Page.html">Sign Up</a>
+    </p>
+
+    <p id="message" style="color:red;"></p>
+  </div>
+ <script src="../js/Login_Page.js"></script>
+</body>
+</html>

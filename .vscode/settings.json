@@ -1,0 +1,4 @@
+{
+    "CodeGPT.apiKey": "Ollama",
+    "livePreview.defaultPreviewPath": "/server/public/html/Quiz.html"
+}

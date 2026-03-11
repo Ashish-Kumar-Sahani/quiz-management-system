@@ -1,0 +1,249 @@
+/* ===== Base Styling ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  height: 100vh;
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  color: #fff;
+  display: flex;
+}
+
+/* ===== Dashboard Layout ===== */
+.dashboard {
+  display: flex;
+  width: 100%;
+  backdrop-filter: blur(10px);
+}
+
+/* ===== Sidebar ===== */
+.sidebar {
+  width: 270px;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(15px);
+  border-right: 1px solid rgba(255, 255, 255, 0.3);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.profile {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.profile-pic {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  border: 2px solid #fff;
+  margin-bottom: 10px;
+  object-fit: cover ;
+  object-position: top center;
+}
+
+.menu a {
+  display: block;
+  color: #fff;
+  text-decoration: none;
+  margin: 15px 0;
+  padding: 10px;
+  border-radius: 10px;
+  transition: background 0.3s;
+}
+
+.menu a:hover,
+.menu a.active {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+.sidebar-footer {
+  font-size: 12px;
+  text-align: center;
+  opacity: 0.7;
+}
+
+/* ===== Main Content ===== */
+.main-content {
+  flex: 1;
+  padding: 30px;
+  overflow-y: auto;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header-actions button {
+  background: rgba(255, 255, 255, 0.2);
+  border: none;
+  color: #fff;
+  font-size: 18px;
+  border-radius: 50%;
+  margin-left: 10px;
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.header-actions button:hover {
+  background: rgba(255, 255, 255, 0.4);
+}
+.header-actions {
+  position: absolute;
+  top: 20px;
+  right: 30px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.header-actions button {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  font-size: 22px;
+  color: white;
+  transition: transform 0.2s ease;
+}
+
+.header-actions button:hover {
+  transform: scale(1.1);
+}
+
+/* 👤 Profile Dropdown */
+.profile-menu {
+  position: absolute;
+  top: 50px;
+  right: 0;
+  background: linear-gradient(145deg, #3b2ca7, #5a36ff);
+  border-radius: 16px;
+  padding: 20px 15px;
+  width: 230px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+  color: #fff;
+  text-align: center;
+  opacity: 0;
+  transform: translateY(-10px);
+  pointer-events: none;
+  transition: all 0.3s ease;
+  z-index: 100;
+}
+
+.profile-menu.show {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+
+.profile-pic {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  margin-bottom: 10px;
+  border: 2px solid #fff;
+}
+
+.profile-menu button {
+  width: 100%;
+  padding: 8px;
+  margin-top: 10px;
+  background: #5b36ff;
+  border: none;
+  border-radius: 8px;
+  color: #fff;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.2s;
+}
+
+.profile-menu button:hover {
+  background: #715bff;
+}
+
+
+/* ===== About Section ===== */
+.about {
+  margin: 30px 0;
+  background: rgba(255, 255, 255, 0.15);
+  padding: 20px;
+  border-radius: 20px;
+}
+
+/* ===== Quiz Cards ===== */
+.quiz-section h2 {
+  margin-bottom: 15px;
+}
+
+.quiz-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.quiz-card {
+  background: rgba(255, 255, 255, 0.15);
+  padding: 20px;
+  border-radius: 20px;
+  text-align: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.quiz-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+.quiz-card button {
+  background: linear-gradient(135deg, #2575fc, #6a11cb);
+  border: none;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 12px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: all 0.3s;
+}
+
+.quiz-card button:hover {
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  transform: scale(1.05);
+}
+
+/* ===== Leaderboard ===== */
+.leaderboard {
+  margin: 30px 0;
+  background: rgba(255, 255, 255, 0.15);
+  padding: 20px;
+  border-radius: 20px;
+}
+
+.leaderboard ul {
+  list-style: none;
+  margin-top: 10px;
+}
+
+.leaderboard li {
+  margin: 8px 0;
+  font-weight: 500;
+}
+
+/* ===== Footer ===== */
+.footer {
+  margin-top: 30px;
+  font-size: 14px;
+  text-align: center;
+}
+
+.footer a {
+  color: #fff;
+  text-decoration: underline;
+}

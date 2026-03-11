@@ -1,0 +1,71 @@
+body,html {
+      justify-content: center;
+      width: 100%;
+      align-items: center;
+      display: flex;
+      flex-direction: column;
+      background-color: #fafafa;
+    }
+    h1 {
+      color: rgb(49, 130, 236);
+      font-weight: 1200;
+      font-size: 50px;
+      font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    }
+    .container {
+      width: 440px;
+      height: 500px;
+      justify-content: center;
+      align-items: center;
+      display: flex;
+      flex-direction: column;
+      border-radius: 18px;
+      box-shadow: 0 0 10px rgb(210, 207, 207);
+      background-color: white;
+      padding: 20px;
+    }
+    h3 { font-size: 43px; }
+    form p {
+      margin: 6px auto;
+      font-size: 18px;
+      font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    }
+    form input {
+      width: 250px;
+      height: 40px;
+      border-radius: 4px;
+      border: none;
+      box-shadow: 0 0 2px black;
+      outline: none;
+      font-size: 16px;
+      padding-left: 10px;
+    }
+    button{
+   justify-content: center;
+   align-items: center;
+   display: flex;
+   flex-direction: row;
+    }
+    .Login {
+
+      margin: 20px auto;
+      width: 120px;
+      height: 43px;
+      border-radius: 6px;
+      border: none;
+      color: #ffffff;
+      background-color: #0d47a1;
+      cursor: pointer;
+    }
+    .Login:hover { background-color: #1565c0; }
+    .Login:active { background-color: #002171; }
+    a {
+      color: rgb(84, 88, 183);
+      text-decoration: none;
+    }
+    img {
+      width: 30px;
+      height: 30px;
+      position: absolute;
+      margin: -15px -10px -10px -40px;
+    }

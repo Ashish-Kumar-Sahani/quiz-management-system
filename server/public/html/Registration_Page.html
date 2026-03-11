@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Smart Quiz</title>
+    <link rel="stylesheet" href="../css/Registration_Page.css" />
+</head>
+<body> 
+     <h1>Create Your Account</h1>
+    <div class="container">
+        <h3>Sign up to start testing your knowledge and compete with friends</h3>
+        <form id="registerForm">
+            <label for="FullName">Full Name:</label>
+            <input type="text" id="FullName" name="fullName" placeholder="Enter your Full name" title="Full Name">
+            <br>
+            <label for="UserName">User Name:</label>
+            <input type="text" id="UserName" name="userName" placeholder="Create a UserName">
+            <br>
+            <label for="gender">Gender:</label>
+            <select id="gender" name="gender">
+                 <option value="">Select</option>
+                 <option value="Male">Male</option>
+                 <option value="Female">Female</option>
+                 <option value="Other">Other</option>
+            </select>
+            <br>
+            <label for="Email">Email:</label>
+            <input type="email" id="Email" name="email" placeholder="Enter your Email address">
+            <br>
+            <label for="Password">Password:</label>
+            <input type="password" id="Password" name="password" placeholder="Create a Password">
+            <span id="toggleIcon">
+           <a href="#" title="Show/Hide Password">
+           <img id="toggleImg" src="../html/hide.png" alt="Show/Hide Password Icon" data-hide-src="../html/hide.png" data-show-src="../html/visual.png">
+         </a>
+       </span>
+            <br>
+            <label for="ConfirmPassword">Confirm Password:</label>
+            <input type="password" id="ConfirmPassword" name="confirmPassword" placeholder="Re-enter your Password">       
+            <br>
+            <button type="submit">Sign UP</button>
+        </form>
+        <p>Already have an Account? <a href="../html/Login_Page.html">Login Now</a></p>
+        <p id="message"></p>
+    </div>
+    <script src="../js/Registration_Page.js"></script>
+</body>
+</html>
